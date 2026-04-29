@@ -1,0 +1,206 @@
+* {
+  transition: all 0.3s ease;
+}
+
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto";
+  color: #2c3e50;
+}
+
+/* Cards */
+.card {
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: #fff;
+  backdrop-filter: blur(10px);
+}
+
+.card:hover {
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+/* Dashboard Stat Cards */
+.col-md-4 .card {
+  position: relative;
+  overflow: hidden;
+}
+
+.col-md-4 .card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #3498db, #2ecc71);
+}
+
+.col-md-4:nth-child(1) .card::before {
+  background: linear-gradient(90deg, #3498db, #2980b9);
+}
+
+.col-md-4:nth-child(2) .card::before {
+  background: linear-gradient(90deg, #2ecc71, #27ae60);
+}
+
+.col-md-4:nth-child(3) .card::before {
+  background: linear-gradient(90deg, #e74c3c, #c0392b);
+}
+
+.col-md-4 .card h5 {
+  color: #7f8c8d;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.col-md-4 .card h3 {
+  color: #2c3e50;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(
+    135deg,
+    rgba(52, 73, 94, 0.95),
+    rgba(44, 62, 80, 0.95)
+  ) !important;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.5px;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #2980b9, #1f618d);
+  box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #27ae60, #1e8449);
+  box-shadow: 0 6px 20px rgba(46, 204, 113, 0.4);
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+.btn-danger:hover {
+  background: linear-gradient(135deg, #c0392b, #a93226);
+  box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
+}
+
+/* Tables */
+.table {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #ecf0f1;
+}
+
+.table thead {
+  background: linear-gradient(135deg, #34495e, #2c3e50);
+  color: #fff;
+}
+
+.table th {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border: none;
+  padding: 16px;
+}
+
+.table td {
+  padding: 14px 16px;
+  border-color: #ecf0f1;
+  color: #34495e;
+}
+
+.table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+/* Headings */
+h2,
+h3 {
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 24px;
+  letter-spacing: -0.5px;
+}
+
+h4 {
+  color: #34495e;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+/* Chart Container */
+.card canvas {
+  max-height: 300px;
+}
+
+/* Chart.js styling */
+canvas {
+  background: linear-gradient(
+    to bottom,
+    rgba(52, 152, 219, 0.03),
+    rgba(46, 204, 113, 0.03)
+  );
+  border-radius: 8px;
+  padding: 12px;
+}
+
+/* Links */
+a {
+  color: #3498db;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #2980b9;
+}
+
+/* Navbar Links */
+.navbar a {
+  text-decoration: none !important;
+  font-weight: 600;
+  margin: 0 15px;
+  transition: opacity 0.3s ease;
+}
+
+.navbar a:hover {
+  opacity: 0.8;
+}
